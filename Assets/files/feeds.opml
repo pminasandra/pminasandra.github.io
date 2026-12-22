@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>RSS dashboard feeds</title>
+    <dateCreated>Tue, 22 Dec 2026 05:41:36 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Uncategorized" title="Uncategorized">
+    </outline>
+    <outline text="Videos" title="Videos">
+    </outline>
+    <outline text="Podcasts" title="Podcasts">
+    </outline>
+    <outline text="RSS" title="RSS">
+      <outline text="A Collection of Unmitigated Pedantry" title="A Collection of Unmitigated Pedantry" type="rss" xmlUrl="https://acoup.blog/feed/" category="RSS"/>
+      <outline text="AI: A Guide for Thinking Humans" title="AI: A Guide for Thinking Humans" type="rss" xmlUrl="https://aiguide.substack.com/feed" category="RSS"/>
+      <outline text="Ars Technica - Features" title="Ars Technica - Features" type="rss" xmlUrl="https://feeds.arstechnica.com/arstechnica/features" category="RSS"/>
+      <outline text="Bartosz Ciechanowski" title="Bartosz Ciechanowski" type="rss" xmlUrl="https://ciechanow.ski/atom.xml" category="RSS"/>
+      <outline text="Beneath Ceaseless Skies" title="Beneath Ceaseless Skies" type="rss" xmlUrl="https://beneath-ceaseless-skies.com/issues/feed/" category="RSS"/>
+      <outline text="bioGraphic" title="bioGraphic" type="rss" xmlUrl="https://biographic.com/rss" category="RSS"/>
+      <outline text="Elements of Evolutionary Anthropology" title="Elements of Evolutionary Anthropology" type="rss" xmlUrl="https://elevanth.org/blog/feed" category="RSS"/>
+      <outline text="Interconnected" title="Interconnected" type="rss" xmlUrl="https://interconnected.org/home/feed" category="RSS"/>
+      <outline text="It&apos;s FOSS" title="It&apos;s FOSS" type="rss" xmlUrl="https://feed.itsfoss.com/" category="RSS"/>
+      <outline text="Jeff Geerling" title="Jeff Geerling" type="rss" xmlUrl="https://www.jeffgeerling.com/blog.xml" category="RSS"/>
+      <outline text="Julia Evans" title="Julia Evans" type="rss" xmlUrl="https://jvns.ca/atom.xml" category="RSS"/>
+      <outline text="Knowable Magazine" title="Knowable Magazine" type="rss" xmlUrl="https://knowablemagazine.org/rss" category="RSS"/>
+      <outline text="Lightspeed Magazine" title="Lightspeed Magazine" type="rss" xmlUrl="https://www.lightspeedmagazine.com/rss-2/" category="RSS"/>
+      <outline text="LWN.net Weekly Editions" title="LWN.net Weekly Editions" type="rss" xmlUrl="https://lwn.net/headlines/weekly" category="RSS"/>
+      <outline text="McSweeney&apos;s Internet Tendency" title="McSweeney&apos;s Internet Tendency" type="rss" xmlUrl="https://www.mcsweeneys.net/rss" category="RSS"/>
+      <outline text="MIT Technology Review" title="MIT Technology Review" type="rss" xmlUrl="https://www.technologyreview.com/feed/" category="RSS"/>
+      <outline text="NASA - APOD" title="NASA - APOD" type="rss" xmlUrl="https://apod.com/feed.rss" category="RSS"/>
+      <outline text="NASA Image of the Day" title="NASA Image of the Day" type="rss" xmlUrl="https://www.nasa.gov/feeds/iotd-feed/" category="RSS"/>
+      <outline text="Nightmare Magazine" title="Nightmare Magazine" type="rss" xmlUrl="https://www.nightmare-magazine.com/rss-2/" category="RSS"/>
+      <outline text="NotABlog - George R R Martin" title="NotABlog - George R R Martin" type="rss" xmlUrl="https://georgerrmartin.com/notablog/feed/" category="RSS"/>
+      <outline text="Pasts Imperfect" title="Pasts Imperfect" type="rss" xmlUrl="https://pasts-imperfect.ghost.io/rss/" category="RSS"/>
+      <outline text="Pluralistic: Daily links from Cory Doctorow" title="Pluralistic: Daily links from Cory Doctorow" type="rss" xmlUrl="https://pluralistic.net/feed/" category="RSS"/>
+      <outline text="Poem of the Day - The Poetry Foundation" title="Poem of the Day - The Poetry Foundation" type="rss" xmlUrl="https://www.poetryfoundation.org/rss/poemoftheday" category="RSS"/>
+      <outline text="Quanta Magazine" title="Quanta Magazine" type="rss" xmlUrl="https://www.quantamagazine.org/feed/" category="RSS"/>
+      <outline text="Red Blob Games" title="Red Blob Games" type="rss" xmlUrl="https://www.redblobgames.com/blog/posts.xml" category="RSS"/>
+      <outline text="Saturday Morning Breakfast Cereal" title="Saturday Morning Breakfast Cereal" type="rss" xmlUrl="https://www.smbc-comics.com/comic/rss" category="RSS"/>
+      <outline text="Sentence first" title="Sentence first" type="rss" xmlUrl="https://stancarey.wordpress.com/feed/" category="RSS"/>
+      <outline text="The Dark Magazine" title="The Dark Magazine" type="rss" xmlUrl="https://www.thedarkmagazine.com/feed/" category="RSS"/>
+      <outline text="The Other End" title="The Other End" type="rss" xmlUrl="https://theotherendcomics.tumblr.com/rss" category="RSS"/>
+      <outline text="The Public Domain Review" title="The Public Domain Review" type="rss" xmlUrl="https://publicdomainreview.org/rss.xml" category="RSS"/>
+      <outline text="The Rogue Art Historian" title="The Rogue Art Historian" type="rss" xmlUrl="https://theroguearthistorian.com/blog-feed/feed" category="RSS"/>
+      <outline text="The Transmitter" title="The Transmitter" type="rss" xmlUrl="https://www.thetransmitter.org/feed/" category="RSS"/>
+      <outline text="Undark Magazine" title="Undark Magazine" type="rss" xmlUrl="https://undark.org/feed/" category="RSS"/>
+      <outline text="Wikimedia Commons Picture of the Day" title="Wikimedia Commons Picture of the Day" type="rss" xmlUrl="https://commons.wikimedia.org/w/api.php?action=featuredfeed&amp;feed=potd&amp;feedformat=atom&amp;language=en" category="RSS"/>
+      <outline text="xkcd.com" title="xkcd.com" type="rss" xmlUrl="https://xkcd.com/rss.xml" category="RSS"/>
+      <outline text="Futility Closet" title="Futility Closet" type="rss" xmlUrl="https://www.futilitycloset.com/feed/" category="RSS"/>
+      <outline text="Our World in Data" title="Our World in Data" type="rss" xmlUrl="https://ourworldindata.org/atom.xml" category="RSS"/>
+      <outline text="Improbable Research" title="Improbable Research" type="rss" xmlUrl="https://www.improbable.com/feed/" category="RSS"/>
+      <outline text="Fake History Hunter" title="Fake History Hunter" type="rss" xmlUrl="https://fakehistoryhunter.net/feed" category="RSS"/>
+      <outline text="In the Swarm — CASCB Newsletter" title="In the Swarm — CASCB Newsletter" type="rss" xmlUrl="https://cascb-ukn.github.io/In-the-swarm/rss.xml" category="RSS"/>
+      <outline text="Works in Progress RSS Feed" title="Works in Progress RSS Feed" type="rss" xmlUrl="https://worksinprogress.co/rss.xml" category="RSS"/>
+      <outline text="Clarkesworld Magazine - Science Fiction &amp; Fantasy" title="Clarkesworld Magazine - Science Fiction &amp; Fantasy" type="rss" xmlUrl="https://clarkesworldmagazine.com/feed" category="RSS"/>
+    </outline>
+    <outline text="Mastodon" title="Mastodon">
+      <outline text="LastWeekTonight" title="LastWeekTonight" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3XTzVzaHQEd30rQbuvCtTQ" category="Mastodon"/>
+      <outline text="Overly Sarcastic Productions" title="Overly Sarcastic Productions" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCodbH5mUeF-m_BsNueRDjcw" category="Mastodon"/>
+      <outline text="Veritasium" title="Veritasium" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA" category="Mastodon"/>
+      <outline text="Sebastian Lague" title="Sebastian Lague" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmtyQOKKmrMVaKuRXz02jbQ" category="Mastodon"/>
+      <outline text="3Blue1Brown" title="3Blue1Brown" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw" category="Mastodon"/>
+    </outline>
+    <outline text="News" title="News">
+    </outline>
+  </body>
+</opml>

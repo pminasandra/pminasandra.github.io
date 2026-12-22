@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pranav Minasandra</title>
+<link rel="stylesheet" href="/Assets/style.css">
+<link rel="stylesheet" href="/Assets/addon.css">
+<link rel="stylesheet" href="/Assets/blog.css">
+
+<script src="/Scripts/populate-navbar.js" defer></script>
+<script src="/Scripts/populate-footer.js" defer></script>
+<link rel="canonical" href="/reviews/2026/12/22/how-to-reclaim-attention.html"/>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Pranav Minasandra">
+<meta name="description" content="Jeff Hammerbacher said “The best minds of my generation are thinking about how
+to make people click ads. That sucks.” Thanks Jeff. But what sucks even more is
+that algorithmic feeds are designed to keep people hooked and starving for the
+next post. In the era of Shorts and TikTok, an RSS feed is a simple way to start
+reclaiming your waning attention span.
+">
+<meta name="title" content="How to reclaim your stolen attention span: Building an RSS feed">
+<meta name="image" content="https://pminasandra.github.io/Assets/images/blog/Feed-icon.svg"/>
+<meta name="thumbnail" content="https://pminasandra.github.io/Assets/images/blog/Feed-icon.svg"/>
+<meta name="banner" content="https://pminasandra.github.io/Assets/images/blog/Feed-icon.svg"/>
+
+<!-- I don't want to add these meta things, but without them the shared link looks like crap --!>
+<meta name="og:type" content="article"/>
+<meta name="og:title" content="How to reclaim your stolen attention span: Building an RSS feed"/>
+<meta name="og:site_name" content="Pranav Minasandra Reviews"/>
+<meta name="og:url" content="/reviews/2026/12/22/how-to-reclaim-attention.html"/>
+<meta name="og:image" content="https://pminasandra.github.io/Assets/images/blog/Feed-icon.svg"/>
+<meta name="og:image" content="/Assets/images/blog/Feed-icon.svg"/>
+<!--meta name="og:image:secure_url" content="https://pminasandra.github.io/Assets/images/blog/Feed-icon.svg"/--!>
+<meta name="og:description" content="Jeff Hammerbacher said “The best minds of my generation are thinking about how
+to make people click ads. That sucks.” Thanks Jeff. But what sucks even more is
+that algorithmic feeds are designed to keep people hooked and starving for the
+next post. In the era of Shorts and TikTok, an RSS feed is a simple way to start
+reclaiming your waning attention span.
+"/>
+<meta name="article:published_time" content="2026-12-22 00:00:00 +0530"/>
+
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:creator" content="@PMinasandra"/>
+<meta name="twitter:title" content="How to reclaim your stolen attention span: Building an RSS feed"/>
+<meta name="twitter:site" content="Pranav Minasandra Reviews"/>
+<meta name="twitter:site_name" content="/reviews"/>
+<meta name="twitter:domain" content="https://pminasandra.github.io"/>
+<meta name="twitter:image" content="https://pminasandra.github.io/Assets/images/blog/Feed-icon.svg"/>
+<meta name="twitter:description" content="Jeff Hammerbacher said “The best minds of my generation are thinking about how
+to make people click ads. That sucks.” Thanks Jeff. But what sucks even more is
+that algorithmic feeds are designed to keep people hooked and starving for the
+next post. In the era of Shorts and TikTok, an RSS feed is a simple way to start
+reclaiming your waning attention span.
+"/>
+<style>
+html {
+color: black!important;
+font-size: 12pt;
+}
+
+#displaypic{
+float: right;
+text-align: center;
+padding-top: 50px;
+}
+</style>
+</head>
+
+<body>
+<header>
+</header>
+<h2>Pranav Minasandra, PhD</h2>
+<div id="navbar"></div>
+
+<script src="/Scripts/populate-navbar.js" defer></script>
+<main>
+<h1 class="post-title">How to reclaim your stolen attention span: Building an RSS feed</h1>
+<h1 class="post-author">Reviewed by Pranav Minasandra</h1> 
+<h1 class="post-date">22 Dec 2026</h1>
+
+<img src="/Assets/images/blog/Feed-icon.svg" class="post-cover">
+
+<p>Jeff Hammerbacher said “The best minds of my generation are thinking about how
+to make people click ads. That sucks.” Thanks Jeff. But what sucks even more is
+that algorithmic feeds are designed to keep people hooked and starving for the
+next post. In the era of Shorts and TikTok, an RSS feed is a simple way to start
+reclaiming your waning attention span.</p>
+
+<h1 id="the-fall-of-attention-and-the-rise-of-attention-economies">The fall of attention and the rise of attention economies</h1>
+
+<p>After I turned 18, I have generally disliked social media platforms.
+I never had an Instagram profile, I never explored TikTok, and I deleted
+my Twitter and Facebook accounts after the rise of the Nerd Reich. Still,
+I found myself spending inordinate amounts of time on YouTube and Reddit this
+year. In parallel, I could feel my brain’s ability to focus on single,
+long-horizon tasks begin to fail. Somehow, there was an activation barrier to
+read books, or even long articles. At some point, even watching a long video or
+movie began to feel like a chore.
+This was not (completely) on me: Like Jeff said, top engineering talent and
+enormous capital is poured into research that maximises your probability of
+staying on the site and querying the next post.
+I am paid for my thinking, and losing the ability
+to focus could genuinely harm my career. More importantly, I don’t want to live with no
+attention span simply to hand Timmy Trillionaire another couple billion
+dollars. It felt pretty insulting: how can an algorithm created by someone in silicon
+valley affect what happens within the sanctity of my own skull?</p>
+
+<p>But if I knew that this loss of attention was happening, what was it that kept
+me coming back to Reddit and YouTube everyday? What exactly was I looking for?
+These are not ‘social’ sites like Facebook, where people often get locked in
+because it’s the only way they can talk to a second cousin or high-school friend.
+The channels I subscribed to put up only a few minutes of content every week.
+Beyond the obvious ‘oh-look-pretty-colourful-lights’ explanation, why was my
+brain making me go back to these sites again and again? I realised that the most
+important feature for me was that these sites often pointed me to new magazine
+articles, long-form essays, and the like, which I tried hard to read. Although
+my ailing attention span didn’t necessarily let me read those articles, I at
+least got the gist. My brain wanted to learn new things, and I had made
+attention-alligator sites its main source of new information.</p>
+
+<h1 id="the-solution-rss">The solution: RSS</h1>
+
+<p><a href="https://en.wikipedia.org/wiki/RSS">Really Simple Syndication</a> (RSS) is an
+old way to use the internet. This is how it works: if you are a publisher on the
+internet (e.g., you have a blog), you maintain a special file on your website (for
+instance, called <code class="language-plaintext highlighter-rouge">www.your.site/feed.xml</code>). This file contains computer-readable
+information about your recent posts. Let us assume a large number of sites host
+such <code class="language-plaintext highlighter-rouge">feed.xml</code> files. Now as a consumer of content, you use a software called
+an RSS Reader that looks at all the sites you usually read, finds out what new
+posts have come up, and displays those posts with whatever formatting you like
+in one single software or web-page, a personalised feed just for you.</p>
+
+<p>There was a time when the internet was built by people with
+other users in mind. XKCD <a href="https://xkcd.com/3338/">recently</a> made a pretty touching
+comic about this. RSS is from such a time: an RSS feed is not algorithmic
+(unless you program an algorithm yourself). This means the content to which you subscribe
+is simply shown in reverse chronological order. It is interoperable, meaning
+that an RSS reader cannot lock you in: if they start messing about, you can
+easily take the bunch of feeds you follow and switch to a different app, or make
+one yourself. RSS
+readers are usually easy to set up, and the feed they present offers fewer distractions (ads
+or calls to action) compared to most of the internet. Cory Doctorow makes the case for RSS
+much better than I can, and I encourage you to read <a href="https://pluralistic.net/2024/10/16/keep-it-really-simple-stupid/#read-receipts-are-you-kidding-me-seriously-fuck-that-noise">his post</a>.</p>
+
+<p>There are many RSS Readers, but I decided to go with the <a href="https://community.obsidian.md/plugins/rss-dashboard">Obsidian RSS Dashboard Community
+Plugin</a>. I already use
+<a href="https://obsidian.md/">Obsidian</a> extensively for notes and organising my
+thoughts. Syncthing and Tailscale let me
+keep my Obsidian files synchronised across devices for free (hey, maybe I’ll write
+about that some time). My feed looks exactly how I want it to look, and I can more
+comfortably read long articles. In the longer run, I can easily write a short
+script to parse through your aggregated RSS content, and display it in
+a different order, or use a local LLM to scan for relevant content (as I mean to
+do with a bunch of news RSS sites).</p>
+
+<h1 id="so-did-it-work">So, did it work?</h1>
+
+<p>Yay for RSS! So what happened? Did my attention span miraculously get better,
+making me the better version of myself I always knew was in my heart all along?
+Well, yes and no. My attention span <em>absolutely</em> got better. I am increasingly reading
+more nuanced content, and I can feel myself being less prone to
+making flash judgments on topics. However, the part about the brain liking
+colourful flashing content is still true. RSS Feeds are aesthetically dull and
+monotonous by design, and sometimes I still crave a YouTube video. I did
+completely quit Reddit, however.</p>
+
+<p>More interestingly, being exposed to more of content made with genuine
+love and passion made me much less cynical than before. There is still a small
+internet out there, outside the walled gardens of the big tech oligopoly. In
+this era of slop, people still write and read interesting things.</p>
+
+<p>I recommend trying out an RSS feed for the sake of your own sanity. I’m
+suggesting a few websites that I subscribe to below, and I’m also uploading the
+<a href="/Assets/files/feeds.opml">‘OPML’ file</a> that lists everything my feed gets its content from. You can simply
+plug it into your RSS Reader if you wish. I’m happy to hear suggestions for other
+feed sources from you, if you want to respond on whatever social media site led
+you to this post. (I will also try to soon make a joint RSS feed for this blog
+and for <a href="/remarkable">my comics</a>).</p>
+
+<h1 id="what-i-add-to-my-rss-feed">What I add to my RSS feed</h1>
+
+<p>Below are the highlights. You can also simply download and use my OPML file to
+get access to everything I subscribe to.</p>
+
+<h2 id="non-fiction">Non-fiction</h2>
+
+<ul>
+  <li>
+    <p><strong>Ars Technica - Features</strong> (<a href="https://feeds.arstechnica.com/arstechnica/features">(feedlink)</a>) |
+  Ars Technica provides a somewhat balanced treatment of technology and tech
+  policy, and sometimes points me to new, useful things I had no idea about.</p>
+  </li>
+  <li>
+    <p><strong>bioGraphic</strong> <a href="https://biographic.com/rss">(feedlink)</a> |
+  All things ecology and climate related. Think National Geographic, but with
+  better editors.</p>
+  </li>
+  <li>
+    <p><strong>It’s FOSS</strong> <a href="https://feed.itsfoss.com/">(feedlink)</a> |
+  Abhishek Prakash’s effort to bring together news and tips related to Linux
+  and Fully Open Source Software. They also provide a more recent weekly
+  newsletter on Local AI, which I find helpful. The site does sometimes nag
+  you to subscribe and pay, but I feel it is understandable in the current
+  state of things.</p>
+  </li>
+  <li>
+    <p><strong>NASA - APOD</strong> <a href="https://apod.com/feed.rss">(feedlink)</a> |
+  One of the oldest jewels of RSS feeds, NASA’s Astro Picture of the Day feed
+  provides one nice space-related image everyday.</p>
+  </li>
+  <li>
+    <p><strong>Our World in Data</strong> <a href="https://ourworldindata.org/atom.xml">(feedlink)</a> |
+  Pretty cool, thought-provoking data visualisations.</p>
+  </li>
+  <li>
+    <p><strong>Pluralistic</strong> <a href="https://pluralistic.net/feed/">(feedlink)</a> |
+  Cory Doctorow’s thoughts on internet and tech policy. Doctorow has been
+  influential in the development of my own worldview for a very long time, and
+  I recommend this feed stronger than all the rest.</p>
+  </li>
+  <li>
+    <p><strong>Quanta Magazine</strong> <a href="https://www.quantamagazine.org/feed/">(feedlink)</a> |
+  Effective, mostly rigorous science communication articles. I feel Quanta has
+  recently begun to show a mild bias towards frontier AI companies. This is
+  based on the disparity between how most scientists I know think about these
+  companies, vs how Quanta articles sometimes present the scientific community’s consensus. Still,
+  we all live in bubbles, so maybe my assessment is too strong.</p>
+  </li>
+  <li>
+    <p><strong>The Public Domain Review</strong> <a href="https://publicdomainreview.org/rss.xml">(feedlink)</a> |
+  Posts about art, history, and policy surrounding the public domain.</p>
+  </li>
+  <li>
+    <p><strong>The Transmitter</strong> <a href="https://www.thetransmitter.org/feed/">(feedlink)</a> |
+  Neuroscience and neuroethology news for a scientific audience. Oh how I wish
+  there was one of these for behavioural ecology. (Or biology in general).</p>
+  </li>
+  <li>
+    <p><strong>Wikimedia Commons Picture of the Day</strong> <a href="https://commons.wikimedia.org/w/api.php?action=featuredfeed&amp;feed=potd&amp;feedformat=atom&amp;language=en">(feedlink)</a> |
+  One daily Wikimedia Commons image, without content. Great way to find
+  out-of-field, sometimes hilarious images.</p>
+  </li>
+</ul>
+
+<h2 id="fiction-and-literary-delights">Fiction and literary delights</h2>
+
+<ul>
+  <li>
+    <p><strong>Lightspeed Magazine</strong> <a href="https://www.lightspeedmagazine.com/rss-2/">(feedlink)</a> |
+  Some of the best contemporary short fiction I have read. These stories pass
+  through a tough editorial process, and it shows. Topics are usually science
+  fiction and fantasy themed, although through this lens they touch upon many
+  relevant issues.</p>
+  </li>
+  <li>
+    <p><strong>McSweeney’s Internet Tendency</strong> <a href="https://www.mcsweeneys.net/rss">(feedlink)</a> |
+  Some really funny satire, sometimes quite serious content.</p>
+  </li>
+  <li>
+    <p><strong>Nightmare magazine</strong> <a href="https://www.nightmare-magazine.com/rss-2/">(feedlink)</a> |
+  Like Lightspeed, but new, and focussed on horror.</p>
+  </li>
+  <li>
+    <p><strong>Poem of the Day by The Poetry Foundation</strong> <a href="https://www.poetryfoundation.org/rss/poemoftheday">(feedlink)</a> |
+  One daily poem. I cannot overstate the magnitude of difference reading one
+  poem a day can make on one’s mental and spiritual well-being.</p>
+  </li>
+  <li>
+    <p><strong>The Dark Magazine</strong> <a href="https://www.thedarkmagazine.com/feed/">(feedlink)</a> |
+  Perhaps some of the best horror stories out there. You can probably tell by
+  this point that I love horror. The Dark Magazine does not play around. It’s
+  like r/nosleep when it used to be good, times twenty.</p>
+  </li>
+</ul>
+
+<h2 id="webcomics">Webcomics</h2>
+
+<ul>
+  <li>
+    <p><strong>SMBC Comics</strong> <a href="https://www.smbc-comics.com/comic/rss">(feedlink)</a> |
+  Zach Weinersmith’s SMBC has been a constant companion for as long as I’ve
+  used the internet. I really like his contrarian, irreverent views.</p>
+  </li>
+  <li>
+    <p><strong>The Other End</strong> <a href="https://theotherendcomics.tumblr.com/rss">(feedlink)</a> |
+  This one by the Kohneys is one of the funniest and most surreal webcomics
+  out there. Unfortunately, the RSS feed is generated by Tumblr, so the posts
+  in my feed are just links to open their site whenever they post something.
+  Still good.</p>
+  </li>
+  <li>
+    <p><strong>Xkcd</strong> <a href="https://xkcd.com/rss.xml">(feedlink)</a> |
+  Okay, if you don’t know Randall Munroe’s Xkcd, do yourself a favour and
+  check it out. If you don’t understand a comic, explainxkcd.com always has
+  a pretty nice explanation.</p>
+  </li>
+</ul>
+
+<p><strong>This deviation from the original idea of sharing my thoughts about cool books
+and papers was brought to you by the people who killed the internet.</strong></p>
+
+</main>
+
+
+<footer></footer>
+</body>
+</html>
+
